@@ -39,8 +39,7 @@ My resume is available in this repository: [`Sagar_Kumar_Singh_Resume_CSE.pdf`](
 
 ## 🔗 Connect
 - **GitHub:** [@SagarKumarSingh0](https://github.com/SagarKumarSingh0)
-- **LinkedIn:** [add your link]
-- **Email:** [add your email]
+- **Email:** [singhsagarkumar0@gmail.com]
 
 ## 📌 Note
 This portfolio is continuously updated with new projects and improvements.
