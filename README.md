@@ -22,17 +22,14 @@ Hi, I'm Sagar — a Computer Science Engineering student passionate about web de
 
 ## 📁 Project Structure
 
-
-sagar-portfolio/
-├── index.html # Main page
-├── style.css # Styles
-├── script.js # Interactivity
-├── thanks.html # Contact form confirmation
-├── sagar.jpeg # Profile image
-├── Sagar_Kumar_Singh_Resume_CSE.pdf
-├── README.md
-└── LICENSE
-
+- `index.html` — Main page
+- `style.css` — Styles
+- `script.js` — Interactivity
+- `thanks.html` — Contact form confirmation
+- `sagar.jpeg` — Profile image
+- `Sagar_Kumar_Singh_Resume_CSE.pdf` — Resume PDF
+- `README.md` — Documentation
+- `LICENSE` — License file
 
 ## 📄 Resume
 My resume is available in this repository: [`Sagar_Kumar_Singh_Resume_CSE.pdf`](Sagar_Kumar_Singh_Resume_CSE.pdf)
